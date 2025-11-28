@@ -1,0 +1,121 @@
+body {
+  background: linear-gradient(to right, #9b5de0, #d78fee, #fdcffa);
+  font-family: "Arial", sans-serif;
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  align-items: center;
+}
+p {
+  color: #4a148c;
+  font-size: 25px;
+  font-family: cormorant garamond, serif;
+  margin-bottom: 5px;
+  margin-top: 5px;
+}
+.container {
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 400px;
+  height: 600px;
+  align-items: center;
+}
+img {
+  background-color: thistle;
+  border-radius: 10%;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  position: absolute;
+  top: 35%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.curve-text {
+  font-size: 40px;
+  text-align: center;
+  justify-content: center;
+  position: absolute;
+  left: 50%;
+  top: 25%;
+  transform: translate(-50%, -50%);
+  font-family: kaushan script, cursive;
+}
+.options {
+  width: 100%;
+  margin-bottom: 80px;
+  font-size: 16px;
+  text-align: center;
+  bottom: 18%;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.choice-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  position: absolute;
+  bottom: 20%; /* Sesuaikan posisi di bawah "You have two options" */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+}
+
+/* Yes Button */
+.btn-yes {
+  padding: 10px 30px;
+  font-size: 20px;
+  font-weight: 600;
+  font-family: "Cormorant Garamond", serif;
+  color: white;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+  /* HAPUS left: 40%; */
+}
+
+.btn-yes:hover {
+  opacity: 0.9;
+  box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+}
+
+.btn-yes:active {
+  transform: scale(0.98);
+}
+
+/* No Button */
+.btn-no {
+  padding: 10px 30px;
+  font-size: 20px;
+  font-weight: 600;
+  font-family: "Cormorant Garamond", serif;
+  color: #6a1b9a;
+  background: white;
+  border: 3px solid #e1bee7;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  /* HAPUS left: 60%; */
+}
+
+.btn-no:hover {
+  background: #fce4ec;
+  border-color: #ce93d8;
+}
+
+.btn-no:active {
+  transform: scale(0.98);
+}
+
+.contact-btn {
+  margin-top: auto;
+  padding-top: 20px;
+}

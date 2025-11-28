@@ -1,0 +1,191 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: linear-gradient(to right, #9b5de0, #d78fee, #fdcffa);
+  font-family: "Arial", sans-serif;
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  align-items: center;
+}
+/* Container Utama */
+.card-container {
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 30px 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 450px;
+  min-height: 650px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Judul (H2) */
+h2 {
+  font-size: 36px;
+  color: #6a1b9a;
+  font-family: "Kaushan Script", cursive;
+  text-align: center;
+}
+
+/* Item Wrapper */
+.item {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.item:last-child {
+  margin-bottom: 0;
+}
+
+/* Ikon */
+.icon {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  flex-shrink: 0;
+  border-radius: 12px;
+  padding: 1px;
+}
+
+/* Teks */
+.text {
+  font-size: 18px;
+  color: #333;
+  line-height: 1.4;
+  flex: 1;
+  font-family: "Cormorant Garamond", serif;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .card-container {
+    padding: 30px 20px;
+  }
+
+  h2 {
+    font-size: 28px;
+    margin-bottom: 35px;
+  }
+
+  .icon {
+    width: 60px;
+    height: 60px;
+  }
+
+  .text {
+    font-size: 16px;
+  }
+}
+button {
+  position: absolute;
+  bottom: 13%;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 8px 16px;
+  color: #000;
+  background-color: #e1bee7;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+}
+.franchise-btn {
+  background: linear-gradient(to margin-left, #9b5de0, #d78fee, #fdcffa);
+  border: none;
+  border-radius: 50px;
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #090040;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  position: relative;
+  overflow: hidden;
+  min-width: 80px;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: #090040;
+    transition: left 0.4s ease;
+    z-index: 1;
+  }
+
+  &:hover {
+    color: #f5f5dc;
+
+    &::before {
+      left: 0;
+    }
+
+    .btn-icon {
+      background: #f5f5dc;
+
+      svg {
+        color: #2d2d2d;
+      }
+    }
+  }
+  &:active {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  }
+}
+
+.contact-btn {
+  margin-bottom: 20px;
+  position: absolute;
+  left: 50%;
+  bottom: 10%;
+  transform: translateX(-50%);
+}
+.btn-icon {
+  width: 48px;
+  height: 48px;
+  background: #090040;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.4s ease;
+  position: relative;
+  margin-left: 20%;
+  z-index: 2;
+
+  svg {
+    color: #f5f5dc;
+    transition: all 0.4s ease;
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.franchise-btn {
+  &::after {
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+  }
+  &:active::after {
+    width: 200%;
+    height: 200%;
+  }
+}
+.btn-icon {
+  width: 25px;
+  height: 25px;
+}
